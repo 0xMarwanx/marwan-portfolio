@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Network Vulnerability Assessment",
+    "description": "Performed internal network scanning and vulnerability assessment using Nmap and manual reconnaissance techniques.",
+    "tools": ["Nmap", "Kali Linux", "TCP/IP Analysis"],
+    "github": "https://github.com/yourusername/project1",
+    "demo": ""
+  },
+  {
+    "title": "Web Application Recon Project",
+    "description": "Conducted web reconnaissance and identified potential misconfigurations in a simulated lab environment.",
+    "tools": ["Burp Suite", "OWASP Top 10", "Kali Linux"],
+    "github": "https://github.com/yourusername/project2",
+    "demo": ""
+  }
+]
