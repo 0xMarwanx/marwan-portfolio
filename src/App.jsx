@@ -44,12 +44,13 @@ function App() {
           </h1>
 
           <p className="mt-4 text-2xl md:text-3xl font-medium text-gray-300">
-            Cybersecurity & Penetration Testing Specialist
+            Junior Penetration Tester | Network Security & Web Application Testing
           </p>
 
           <p className="mt-6 text-gray-400 text-lg leading-relaxed">
-            I help businesses identify and mitigate security vulnerabilities
-            through network security assessments and ethical hacking techniques.
+            I identify security weaknesses in web applications and internal networks,
+            helping organizations reduce risk through structured penetration testing
+            and vulnerability assessment.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
@@ -86,9 +87,10 @@ function App() {
           </h2>
 
           <p className="mt-6 text-gray-300 text-lg leading-relaxed">
-            Penetration testing trainee at DEPI with strong foundation in
-            TCP/IP, subnetting, routing, and security principles.
-            Experienced with Kali Linux, Nmap, Metasploit, and lab-based simulations.
+            Cybersecurity student with CCNA and Security+ background, 
+            currently specializing in penetration testing through DEPI. 
+            Experienced in network reconnaissance, vulnerability scanning, 
+            and web application security testing using industry-standard tools.
           </p>
         </div>
       </motion.section>
